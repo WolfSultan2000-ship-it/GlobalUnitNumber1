@@ -24,3 +24,9 @@ header a {
 main {
   padding: 2rem;
 }
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
